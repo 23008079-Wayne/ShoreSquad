@@ -1,0 +1,39 @@
+{
+	"folders": [
+		{
+			"name": "C110 Programming Fundamentals 1",
+			"path": "../../../C110 Programming Fundamentals 1"
+		},
+		{
+			"name": "C210 Programming0.2",
+			"path": "../../../C210 Programming0.2"
+		},
+		{
+			"name": "C206 Software Development Process",
+			"path": "../../../C206 Software Development Process"
+		},
+		{
+			"name": "C237 Software Application Development",
+			"path": "../../../C237 Software Application Development"
+		},
+		{
+			"path": "../../../C372 Payment Technologies"
+		},
+		{
+			"path": "../../../C373 Distributed Ledger Technology Solution"
+		},
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../C369 Financial Tech"
+		},
+		{
+			"path": "../../../FYP"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "C369 Financial Tech",
+		"postman.settings.dotenv-detection-notification-visibility": false
+	}
+}
