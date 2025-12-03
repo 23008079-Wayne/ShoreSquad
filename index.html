@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rally your crew, track weather, and hit the next beach cleanup with ShoreSquad - a social map app for eco-action.">
+    <meta name="theme-color" content="#0066cc">
+    <title>ShoreSquad - Beach Cleanup Community</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>🌊 ShoreSquad</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#map" class="nav-link">Map</a></li>
+                    <li><a href="#weather" class="nav-link">Weather</a></li>
+                    <li><a href="#crew" class="nav-link">My Crew</a></li>
+                    <li><a href="#upcoming" class="nav-link">Cleanups</a></li>
+                    <li><button class="cta-btn">Join Now</button></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Rally Your Crew</h2>
+            <p>Track weather. Organize cleanups. Make eco-action fun.</p>
+            <button class="cta-btn large">Start a Cleanup</button>
+        </div>
+        <div class="hero-graphic">
+            <div class="wave-animation"></div>
+        </div>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section id="map" class="section map-section">
+        <h2>Nearby Beaches</h2>
+        <div class="map-container">
+            <div id="map-placeholder" class="map-placeholder">
+                <p>🗺️ Interactive map will load here</p>
+                <p class="map-hint">Showing beaches in your area with cleanup events</p>
+            </div>
+        </div>
+        <div class="beach-list">
+            <div class="beach-card">
+                <h3>Sentosa Beach</h3>
+                <p>📍 3.5 km away</p>
+                <p>Next cleanup: Dec 10, 10 AM</p>
+                <button class="join-btn">Join Event</button>
+            </div>
+            <div class="beach-card">
+                <h3>East Coast Park</h3>
+                <p>📍 5.2 km away</p>
+                <p>Next cleanup: Dec 12, 2 PM</p>
+                <button class="join-btn">Join Event</button>
+            </div>
+            <div class="beach-card">
+                <h3>Pasir Ris Beach</h3>
+                <p>📍 8.1 km away</p>
+                <p>Next cleanup: Dec 15, 9 AM</p>
+                <button class="join-btn">Join Event</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather Section -->
+    <section id="weather" class="section weather-section">
+        <h2>Weather Check</h2>
+        <div class="weather-container">
+            <div class="weather-card">
+                <h3>Today</h3>
+                <div class="weather-icon">☀️</div>
+                <p class="temp">28°C</p>
+                <p class="condition">Sunny, Light Breeze</p>
+                <p class="advisory">✓ Good cleanup weather!</p>
+            </div>
+            <div class="weather-card">
+                <h3>Tomorrow</h3>
+                <div class="weather-icon">⛅</div>
+                <p class="temp">26°C</p>
+                <p class="condition">Partly Cloudy</p>
+                <p class="advisory">✓ Perfect for outdoor activities</p>
+            </div>
+            <div class="weather-card">
+                <h3>Weekend</h3>
+                <div class="weather-icon">🌧️</div>
+                <p class="temp">24°C</p>
+                <p class="condition">Rainy</p>
+                <p class="advisory">⚠️ Consider rescheduling</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crew Section -->
+    <section id="crew" class="section crew-section">
+        <h2>Your Crew</h2>
+        <div class="crew-stats">
+            <div class="stat">
+                <h3>5</h3>
+                <p>Crew Members</p>
+            </div>
+            <div class="stat">
+                <h3>12</h3>
+                <p>Cleanups Done</p>
+            </div>
+            <div class="stat">
+                <h3>245</h3>
+                <p>kg Collected</p>
+            </div>
+        </div>
+        <div class="crew-members">
+            <div class="member-card">
+                <div class="avatar">👤</div>
+                <h4>Alex</h4>
+                <p>Leader</p>
+            </div>
+            <div class="member-card">
+                <div class="avatar">👤</div>
+                <h4>Jordan</h4>
+                <p>Cleanup Expert</p>
+            </div>
+            <div class="member-card">
+                <div class="avatar">👤</div>
+                <h4>Sam</h4>
+                <p>Social Butterfly</p>
+            </div>
+            <div class="member-card add-member">
+                <p>+ Add Member</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Cleanups -->
+    <section id="upcoming" class="section upcoming-section">
+        <h2>Upcoming Cleanups</h2>
+        <div class="cleanup-list">
+            <div class="cleanup-card">
+                <h3>West Coast Cleanup</h3>
+                <p>📅 Dec 10, 2025 | 10:00 AM</p>
+                <p>👥 12 attending</p>
+                <p>🎯 Target: 100 kg trash</p>
+                <button class="action-btn">View Details</button>
+            </div>
+            <div class="cleanup-card">
+                <h3>Community Beach Day</h3>
+                <p>📅 Dec 15, 2025 | 9:00 AM</p>
+                <p>👥 8 attending</p>
+                <p>🎯 Target: 80 kg trash</p>
+                <button class="action-btn">View Details</button>
+            </div>
+            <div class="cleanup-card">
+                <h3>Night Beach Glow Cleanup</h3>
+                <p>📅 Dec 20, 2025 | 6:00 PM</p>
+                <p>👥 5 attending</p>
+                <p>🎯 Target: 60 kg trash</p>
+                <button class="action-btn">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>ShoreSquad</h4>
+                <p>Making eco-action fun, one beach at a time.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShoreSquad. Let's keep our beaches clean! 🌍</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
